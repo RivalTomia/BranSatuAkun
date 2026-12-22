@@ -1,0 +1,4 @@
+private/
+build/
+*.keystore
+keystore-password.txt

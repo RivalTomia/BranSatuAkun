@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="id.rifal.bransatuakun"
+    android:versionCode="28"
+    android:versionName="3.7">
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="34" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.USE_FINGERPRINT" android:maxSdkVersion="28" />
+    <uses-feature android:name="android.hardware.fingerprint" android:required="false" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+    <queries>
+        <intent><action android:name="android.intent.action.VIEW" /><data android:scheme="https" /></intent>
+    </queries>
+    <application
+        android:label="Bran SatuAkun"
+        android:icon="@drawable/ic_launcher"
+        android:roundIcon="@drawable/ic_launcher"
+        android:allowBackup="false"
+        android:fullBackupContent="false"
+        android:usesCleartextTraffic="false"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name=".MainActivity" android:exported="true"
+            android:configChanges="keyboardHidden|orientation|screenSize|uiMode"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ProfileBrowserActivity" android:exported="false" android:configChanges="keyboardHidden|orientation|screenSize" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ProfileBrowserActivity$Slot0" android:exported="false" android:process=":profile0" android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity android:name=".ProfileBrowserActivity$Slot1" android:exported="false" android:process=":profile1" android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity android:name=".ProfileBrowserActivity$Slot2" android:exported="false" android:process=":profile2" android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity android:name=".ProfileBrowserActivity$Slot3" android:exported="false" android:process=":profile3" android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity android:name=".ProfileBrowserActivity$Slot4" android:exported="false" android:process=":profile4" android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity android:name=".ProfileBrowserActivity$Slot5" android:exported="false" android:process=":profile5" android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity android:name=".ProfileBrowserActivity$Slot6" android:exported="false" android:process=":profile6" android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity android:name=".ProfileBrowserActivity$Slot7" android:exported="false" android:process=":profile7" android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity android:name=".ProfileBrowserActivity$Slot8" android:exported="false" android:process=":profile8" android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity android:name=".ProfileBrowserActivity$Slot9" android:exported="false" android:process=":profile9" android:configChanges="keyboardHidden|orientation|screenSize" />
+        <service android:name="com.wireguard.android.backend.GoBackend$VpnService"
+            android:exported="false"
+            android:permission="android.permission.BIND_VPN_SERVICE">
+            <intent-filter><action android:name="android.net.VpnService" /></intent-filter>
+        </service>
+    </application>
+</manifest>
