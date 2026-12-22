@@ -1,6 +1,6 @@
 # Catatan Bug Bran SatuAkun
 
-## Tes v3.3 di HP Bran — 2026-12-22
+## Tes di HP Bran — 2026-12-22
 
 ### Berhasil ✅
 - Album 3 foto terkirim dan tampil grid.
@@ -15,7 +15,7 @@
 - Nama file gambar teknis panjang; lebih ramah memakai label Foto 1, Foto 2, Foto 3.
 - Token balasan terlihat besar, sekitar 889–1253 token; perlu lebih hemat.
 
-Status: dicatat saja atas instruksi Bran, belum dibuat versi perbaikan.
+Status: dicatat saja atas instruksi Bran, belum dibuat perbaikan.
 
 ### Catatan tambahan Bran
 - Menu bar bawah ikut naik/terlihat saat keyboard chat terbuka; seharusnya sembunyi seperti WhatsApp.

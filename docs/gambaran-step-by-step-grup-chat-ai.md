@@ -1,12 +1,12 @@
 # Gambaran Step by Step Grup Chat AI Bran SatuAkun
 
-Ini gambaran cara kerja versi berikutnya yang diinginkan Bran. Fitur grup chat ini belum ada di v1.4.
+Ini gambaran cara kerja pengembangan yang diinginkan Bran. Fitur grup chat ini belum ada di .
 
 ## Langkah 1: Install Aplikasi
 
-1. Bran menerima file APK Bran SatuAkun versi baru.
+1. Bran menerima file APK Bran SatuAkun.
 2. Bran memasang APK di HP Android.
-3. Bila Play Protect memberi peringatan sideload, Bran memeriksa nama aplikasi dan versi, lalu memilih lanjut hanya bila file berasal dari bran.
+3. Bila Play Protect memberi peringatan sideload, Bran memeriksa nama aplikasi, lalu memilih lanjut hanya bila file berasal dari bran.
 4. Aplikasi dibuka dan meminta izin seperlunya saja: internet, status jaringan, dan biometrik untuk brankas.
 5. Bran membuat PIN atau mengaktifkan sidik jari untuk brankas.
 
@@ -32,12 +32,12 @@ Ini gambaran cara kerja versi berikutnya yang diinginkan Bran. Fitur grup chat i
 2. Bran memberi nama grup, misalnya `Tim Bran`.
 3. Bran memilih peserta grup dari profil API dan profil akun biasa.
 4. Tiap peserta diatur:
-   - Nama tampilan, misalnya Peneliti, Programmer, Penulis, Pemeriksa, Koordinator.
-   - Provider dan model.
-   - Instruksi kerja.
-   - Memori pribadi.
-   - Batas token.
-   - Aktif atau nonaktif.
+ - Nama tampilan, misalnya Peneliti, Programmer, Penulis, Pemeriksa, Koordinator.
+ - Provider dan model.
+ - Instruksi kerja.
+ - Memori pribadi.
+ - Batas token.
+ - Aktif atau nonaktif.
 5. Bran mengatur memori bersama grup yang boleh dibaca semua peserta.
 
 ## Langkah 5: Cara Mereka Bekerja
@@ -73,7 +73,7 @@ Di atas grup terlihat ringkasan budget sesi. Contoh tampilan:
 | Programmer | OpenRouter | 1.800 | 700 | 2.500 | Selesai |
 | Pemeriksa | Gemini | 2.100 | 300 | 2.400 | Selesai |
 | Muse 1 | Akun biasa | Perkiraan | Perkiraan | Perkiraan | Manual |
-| **Total grup** |  |  |  | **6.550 + perkiraan** |  |
+| **Total grup** | | | | **6.550 + perkiraan** | |
 
 Di bawahnya terlihat:
 
